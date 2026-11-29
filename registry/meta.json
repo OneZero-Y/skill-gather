@@ -1,20 +1,20 @@
 {
-  "total_skills": 11293,
+  "total_skills": 11291,
   "sources_count": 15,
-  "last_synced": "2026-11-28T12:44:56.524850Z",
+  "last_synced": "2026-11-29T12:58:57.893393Z",
   "version": "1",
   "categories": {
-    "document": 797,
-    "development": 4996,
-    "devops": 1050,
-    "data": 650,
-    "creative": 892,
+    "document": 796,
+    "development": 5002,
+    "devops": 1047,
+    "data": 668,
+    "creative": 882,
     "security": 145,
     "productivity": 1047,
-    "education": 143,
-    "other": 1072,
+    "education": 141,
+    "other": 1065,
     "ecommerce": 90,
-    "content": 411
+    "content": 408
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 5000,
+    "skillhub-cn": 4998,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11288,
+    "claude_code": 11286,
     "claude_ai": 21,
-    "kiro": 11269,
-    "codex": 10512,
-    "universal": 11282
+    "kiro": 11267,
+    "codex": 10510,
+    "universal": 11280
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1677,
-    "41-60": 9100,
+    "21-40": 1667,
+    "41-60": 9108,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 142,
-    "removed": 142,
-    "modified": 45,
+    "added": 42,
+    "removed": 44,
+    "modified": 61,
     "total_old": 11293,
-    "total_new": 11293
+    "total_new": 11291
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:244667:1795869731539:dev-god",
-      "skill_count": 5000,
-      "synced_at": "2026-11-28T12:44:56.524819+00:00",
+      "fingerprint": "skillhub:245791:1795957121142:dev-god",
+      "skill_count": 4998,
+      "synced_at": "2026-11-29T12:58:57.893365+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,9 +176,9 @@
     }
   },
   "quality": {
-    "total": 11293,
+    "total": 11291,
     "score": {
-      "avg": 44.0,
+      "avg": 44.1,
       "min": 21,
       "max": 87,
       "median": 44,
@@ -188,14 +188,14 @@
     "coverage_pct": {
       "has_description": 99.62,
       "has_license": 2.57,
-      "traceable_to_repo": 55.72,
+      "traceable_to_repo": 55.73,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.59,
-      "has_stars": 73.61
+      "has_install_count": 44.58,
+      "has_stars": 73.47
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 5000,
+        "skills": 4998,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11293,
-      "removed_count": 0,
-      "removed_by_location": 0,
+      "output_count": 11291,
+      "removed_count": 2,
+      "removed_by_location": 2,
       "removed_by_content": 0,
       "disambiguated_ids": 203,
-      "dedup_rate_pct": 0.0,
+      "dedup_rate_pct": 0.02,
       "multi_source_skills": 0,
-      "largest_group": 0,
-      "largest_group_key": "",
+      "largest_group": 2,
+      "largest_group_key": "api.skillhub.cn/org-v0d9nnv7/power-module-procurement-radar",
       "top_overlapping_source_pairs": {}
     }
   }
