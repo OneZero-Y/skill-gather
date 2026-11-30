@@ -1,20 +1,20 @@
 {
   "total_skills": 11291,
   "sources_count": 15,
-  "last_synced": "2026-11-29T12:58:57.893393Z",
+  "last_synced": "2026-11-30T14:57:03.891531Z",
   "version": "1",
   "categories": {
-    "document": 796,
-    "development": 5002,
-    "devops": 1047,
-    "data": 668,
-    "creative": 882,
-    "security": 145,
-    "productivity": 1047,
-    "education": 141,
-    "other": 1065,
+    "document": 774,
+    "development": 5003,
+    "devops": 1037,
+    "data": 755,
+    "creative": 867,
+    "security": 146,
+    "productivity": 1043,
+    "education": 137,
+    "other": 1043,
     "ecommerce": 90,
-    "content": 408
+    "content": 396
   },
   "sources": [
     "anthropics-skills",
@@ -59,16 +59,16 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1667,
-    "41-60": 9108,
+    "21-40": 1632,
+    "41-60": 9143,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 42,
-    "removed": 44,
-    "modified": 61,
-    "total_old": 11293,
+    "added": 155,
+    "removed": 155,
+    "modified": 113,
+    "total_old": 11291,
     "total_new": 11291
   },
   "source_sync_state": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:245791:1795957121142:dev-god",
+      "fingerprint": "skillhub:247665:1796050609267:dev-god",
       "skill_count": 4998,
-      "synced_at": "2026-11-29T12:58:57.893365+00:00",
+      "synced_at": "2026-11-30T14:57:03.891506+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -186,12 +186,12 @@
       "spread": 66
     },
     "coverage_pct": {
-      "has_description": 99.62,
+      "has_description": 99.65,
       "has_license": 2.57,
       "traceable_to_repo": 55.73,
       "confirmed_by_multiple_sources": 0.39,
       "has_install_count": 44.58,
-      "has_stars": 73.47
+      "has_stars": 72.62
     },
     "source_health": {
       "skillhub-cn": {
@@ -323,7 +323,7 @@
       "dedup_rate_pct": 0.02,
       "multi_source_skills": 0,
       "largest_group": 2,
-      "largest_group_key": "api.skillhub.cn/org-v0d9nnv7/power-module-procurement-radar",
+      "largest_group_key": "api.skillhub.cn/org-lsejh13b/resin-procurement-radar",
       "top_overlapping_source_pairs": {}
     }
   }
