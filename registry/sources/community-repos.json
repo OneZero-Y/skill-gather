@@ -321,52 +321,6 @@
       "score": 54
     },
     {
-      "skill_id": "deanpeters/Product-Manager-Skills",
-      "spec": {
-        "name": "product-manager-skills",
-        "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
-        "license": "NOASSERTION",
-        "compatibility": null,
-        "metadata": {},
-        "allowed_tools": null
-      },
-      "discovery": {
-        "source_id": "community-repos",
-        "source_type": "github_repo",
-        "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
-        "source_path": "",
-        "install_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main",
-        "last_synced": "2026-09-12T08:26:29.173155Z",
-        "upstream_commit": "",
-        "repo": "deanpeters/product-manager-skills",
-        "alternate_sources": []
-      },
-      "signals": {
-        "repo_stars": 6926,
-        "last_commit_date": "2026-09-01",
-        "has_scripts": false,
-        "has_references": false,
-        "file_count": 0,
-        "open_issues": null,
-        "install_count": 0,
-        "source_count": 1
-      },
-      "platform": {
-        "claude_code": true,
-        "claude_ai": false,
-        "kiro": true,
-        "codex": true,
-        "universal": true
-      },
-      "category": "development",
-      "tags": [
-        "manager",
-        "product",
-        "skills"
-      ],
-      "score": 54
-    },
-    {
       "skill_id": "gamedev-skills/awesome-gamedev-agent-skills",
       "spec": {
         "name": "awesome-gamedev-agent-skills",
@@ -457,6 +411,52 @@
         "toolkit"
       ],
       "score": 53
+    },
+    {
+      "skill_id": "deanpeters/Product-Manager-Skills",
+      "spec": {
+        "name": "product-manager-skills",
+        "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
+        "license": "NOASSERTION",
+        "compatibility": null,
+        "metadata": {},
+        "allowed_tools": null
+      },
+      "discovery": {
+        "source_id": "community-repos",
+        "source_type": "github_repo",
+        "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
+        "source_path": "",
+        "install_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main",
+        "last_synced": "2026-09-12T08:26:29.173155Z",
+        "upstream_commit": "",
+        "repo": "deanpeters/product-manager-skills",
+        "alternate_sources": []
+      },
+      "signals": {
+        "repo_stars": 6926,
+        "last_commit_date": "2026-09-01",
+        "has_scripts": false,
+        "has_references": false,
+        "file_count": 0,
+        "open_issues": null,
+        "install_count": 0,
+        "source_count": 1
+      },
+      "platform": {
+        "claude_code": true,
+        "claude_ai": false,
+        "kiro": true,
+        "codex": true,
+        "universal": true
+      },
+      "category": "development",
+      "tags": [
+        "manager",
+        "product",
+        "skills"
+      ],
+      "score": 52
     },
     {
       "skill_id": "AvdLee/SwiftUI-Agent-Skill",
@@ -1011,5 +1011,5 @@
     }
   ],
   "total": 22,
-  "generated_at": "2026-11-30T14:57:03.742343+00:00"
+  "generated_at": "2026-12-01T22:17:34.975282+00:00"
 }
