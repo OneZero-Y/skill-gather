@@ -1,20 +1,20 @@
 {
-  "total_skills": 11293,
+  "total_skills": 11292,
   "sources_count": 15,
-  "last_synced": "2026-12-01T22:17:35.126531Z",
+  "last_synced": "2026-12-03T03:29:08.818896Z",
   "version": "1",
   "categories": {
-    "document": 755,
-    "development": 5009,
-    "devops": 1035,
-    "data": 785,
-    "creative": 872,
-    "security": 144,
-    "productivity": 1041,
-    "education": 134,
-    "other": 1029,
-    "ecommerce": 89,
-    "content": 400
+    "document": 748,
+    "development": 5055,
+    "devops": 1037,
+    "data": 784,
+    "creative": 860,
+    "security": 143,
+    "productivity": 1038,
+    "education": 130,
+    "other": 1018,
+    "ecommerce": 87,
+    "content": 392
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 5000,
+    "skillhub-cn": 4999,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11288,
+    "claude_code": 11287,
     "claude_ai": 21,
-    "kiro": 11269,
-    "codex": 10512,
-    "universal": 11282
+    "kiro": 11268,
+    "codex": 10511,
+    "universal": 11281
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1583,
-    "41-60": 9194,
+    "21-40": 1537,
+    "41-60": 9239,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 96,
-    "removed": 94,
-    "modified": 98,
-    "total_old": 11291,
-    "total_new": 11293
+    "added": 66,
+    "removed": 67,
+    "modified": 198,
+    "total_old": 11293,
+    "total_new": 11292
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:248456:1796163430100:dev-god",
-      "skill_count": 5000,
-      "synced_at": "2026-12-01T22:17:35.126501+00:00",
+      "fingerprint": "skillhub:250480:1796268329194:dev-god",
+      "skill_count": 4999,
+      "synced_at": "2026-12-03T03:29:08.818864+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,9 +176,9 @@
     }
   },
   "quality": {
-    "total": 11293,
+    "total": 11292,
     "score": {
-      "avg": 44.1,
+      "avg": 44.2,
       "min": 21,
       "max": 87,
       "median": 44,
@@ -188,14 +188,14 @@
     "coverage_pct": {
       "has_description": 99.67,
       "has_license": 2.57,
-      "traceable_to_repo": 55.72,
+      "traceable_to_repo": 55.73,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.59,
-      "has_stars": 72.01
+      "has_install_count": 44.58,
+      "has_stars": 71.71
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 5000,
+        "skills": 4999,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11293,
-      "removed_count": 0,
-      "removed_by_location": 0,
+      "output_count": 11292,
+      "removed_count": 1,
+      "removed_by_location": 1,
       "removed_by_content": 0,
-      "disambiguated_ids": 202,
-      "dedup_rate_pct": 0.0,
+      "disambiguated_ids": 201,
+      "dedup_rate_pct": 0.01,
       "multi_source_skills": 0,
-      "largest_group": 0,
-      "largest_group_key": "",
+      "largest_group": 2,
+      "largest_group_key": "api.skillhub.cn/user_2f27c082/railway-transport-equipment-forecast",
       "top_overlapping_source_pairs": {}
     }
   }
