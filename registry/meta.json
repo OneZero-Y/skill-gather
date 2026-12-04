@@ -1,20 +1,20 @@
 {
   "total_skills": 11292,
   "sources_count": 15,
-  "last_synced": "2026-12-03T03:29:08.818896Z",
+  "last_synced": "2026-12-04T05:00:04.359211Z",
   "version": "1",
   "categories": {
-    "document": 748,
+    "document": 749,
     "development": 5055,
-    "devops": 1037,
-    "data": 784,
-    "creative": 860,
+    "devops": 1035,
+    "data": 781,
+    "creative": 863,
     "security": 143,
-    "productivity": 1038,
-    "education": 130,
+    "productivity": 1040,
+    "education": 129,
     "other": 1018,
-    "ecommerce": 87,
-    "content": 392
+    "ecommerce": 85,
+    "content": 394
   },
   "sources": [
     "anthropics-skills",
@@ -43,8 +43,8 @@
     "aws-agent-toolkit": 104,
     "bytedance-deerflow": 29,
     "supabase-skills": 13,
-    "voltagent-awesome": 646,
     "community-repos": 22,
+    "voltagent-awesome": 646,
     "skillhub-cn": 4999,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
@@ -59,16 +59,16 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1537,
-    "41-60": 9239,
+    "21-40": 1535,
+    "41-60": 9241,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 66,
-    "removed": 67,
-    "modified": 198,
-    "total_old": 11293,
+    "added": 19,
+    "removed": 19,
+    "modified": 98,
+    "total_old": 11292,
     "total_new": 11292
   },
   "source_sync_state": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:250480:1796268329194:dev-god",
+      "fingerprint": "skillhub:252583:1796360394825:dev-god",
       "skill_count": 4999,
-      "synced_at": "2026-12-03T03:29:08.818864+00:00",
+      "synced_at": "2026-12-04T05:00:04.359181+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -319,11 +319,11 @@
       "removed_count": 1,
       "removed_by_location": 1,
       "removed_by_content": 0,
-      "disambiguated_ids": 201,
+      "disambiguated_ids": 202,
       "dedup_rate_pct": 0.01,
       "multi_source_skills": 0,
       "largest_group": 2,
-      "largest_group_key": "api.skillhub.cn/user_2f27c082/railway-transport-equipment-forecast",
+      "largest_group_key": "api.skillhub.cn/user_6d3be094/full-length-novel-writer",
       "top_overlapping_source_pairs": {}
     }
   }
