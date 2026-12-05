@@ -1,20 +1,20 @@
 {
-  "total_skills": 11292,
+  "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-04T05:00:04.359211Z",
+  "last_synced": "2026-12-05T12:59:28.555490Z",
   "version": "1",
   "categories": {
-    "document": 749,
-    "development": 5055,
-    "devops": 1035,
+    "document": 751,
+    "development": 5058,
+    "devops": 1032,
     "data": 781,
     "creative": 863,
     "security": 143,
-    "productivity": 1040,
-    "education": 129,
-    "other": 1018,
+    "productivity": 1038,
+    "education": 130,
+    "other": 1019,
     "ecommerce": 85,
-    "content": 394
+    "content": 393
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "community-repos": 22,
     "voltagent-awesome": 646,
-    "skillhub-cn": 4999,
+    "skillhub-cn": 5000,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11287,
+    "claude_code": 11288,
     "claude_ai": 21,
-    "kiro": 11268,
-    "codex": 10511,
-    "universal": 11281
+    "kiro": 11269,
+    "codex": 10512,
+    "universal": 11282
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1535,
-    "41-60": 9241,
+    "21-40": 1505,
+    "41-60": 9272,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 19,
-    "removed": 19,
-    "modified": 98,
+    "added": 14,
+    "removed": 13,
+    "modified": 135,
     "total_old": 11292,
-    "total_new": 11292
+    "total_new": 11293
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:252583:1796360394825:dev-god",
-      "skill_count": 4999,
-      "synced_at": "2026-12-04T05:00:04.359181+00:00",
+      "fingerprint": "skillhub:254064:1796475425085:dev-god",
+      "skill_count": 5000,
+      "synced_at": "2026-12-05T12:59:28.555466+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,7 +176,7 @@
     }
   },
   "quality": {
-    "total": 11292,
+    "total": 11293,
     "score": {
       "avg": 44.2,
       "min": 21,
@@ -186,16 +186,16 @@
       "spread": 66
     },
     "coverage_pct": {
-      "has_description": 99.67,
+      "has_description": 99.68,
       "has_license": 2.57,
-      "traceable_to_repo": 55.73,
+      "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.58,
-      "has_stars": 71.71
+      "has_install_count": 44.59,
+      "has_stars": 71.76
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 4999,
+        "skills": 5000,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11292,
-      "removed_count": 1,
-      "removed_by_location": 1,
+      "output_count": 11293,
+      "removed_count": 0,
+      "removed_by_location": 0,
       "removed_by_content": 0,
       "disambiguated_ids": 202,
-      "dedup_rate_pct": 0.01,
+      "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
-      "largest_group": 2,
-      "largest_group_key": "api.skillhub.cn/user_6d3be094/full-length-novel-writer",
+      "largest_group": 0,
+      "largest_group_key": "",
       "top_overlapping_source_pairs": {}
     }
   }
