@@ -505,6 +505,51 @@
       "score": 52
     },
     {
+      "skill_id": "antonbabenko/terraform-skill",
+      "spec": {
+        "name": "terraform-skill",
+        "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
+        "license": "NOASSERTION",
+        "compatibility": null,
+        "metadata": {},
+        "allowed_tools": null
+      },
+      "discovery": {
+        "source_id": "community-repos",
+        "source_type": "github_repo",
+        "source_url": "https://github.com/antonbabenko/terraform-skill",
+        "source_path": "",
+        "install_url": "https://github.com/antonbabenko/terraform-skill/tree/master",
+        "last_synced": "2026-09-12T08:26:29.172129Z",
+        "upstream_commit": "",
+        "repo": "antonbabenko/terraform-skill",
+        "alternate_sources": []
+      },
+      "signals": {
+        "repo_stars": 2338,
+        "last_commit_date": "2026-07-03",
+        "has_scripts": false,
+        "has_references": false,
+        "file_count": 0,
+        "open_issues": null,
+        "install_count": 0,
+        "source_count": 1
+      },
+      "platform": {
+        "claude_code": true,
+        "claude_ai": false,
+        "kiro": true,
+        "codex": true,
+        "universal": true
+      },
+      "category": "devops",
+      "tags": [
+        "skill",
+        "terraform"
+      ],
+      "score": 51
+    },
+    {
       "skill_id": "rudrankriyam/app-store-connect-cli-skills",
       "spec": {
         "name": "app-store-connect-cli-skills",
@@ -550,7 +595,7 @@
         "skills",
         "store"
       ],
-      "score": 52
+      "score": 50
     },
     {
       "skill_id": "machina-sports/sports-skills",
@@ -596,97 +641,7 @@
         "skills",
         "sports"
       ],
-      "score": 51
-    },
-    {
-      "skill_id": "veniceai/skills",
-      "spec": {
-        "name": "skills",
-        "description": "Agent Skills for the Venice.ai API. One folder per surface area, each with a SKILL.md for agent runtimes (Cursor, Claude, Codex, etc.).",
-        "license": "MIT",
-        "compatibility": null,
-        "metadata": {},
-        "allowed_tools": null
-      },
-      "discovery": {
-        "source_id": "community-repos",
-        "source_type": "github_repo",
-        "source_url": "https://github.com/veniceai/skills",
-        "source_path": "",
-        "install_url": "https://github.com/veniceai/skills/tree/main",
-        "last_synced": "2026-09-12T08:26:29.172786Z",
-        "upstream_commit": "",
-        "repo": "veniceai/skills",
-        "alternate_sources": []
-      },
-      "signals": {
-        "repo_stars": 141,
-        "last_commit_date": "2026-09-07",
-        "has_scripts": false,
-        "has_references": false,
-        "file_count": 0,
-        "open_issues": null,
-        "install_count": 0,
-        "source_count": 1
-      },
-      "platform": {
-        "claude_code": true,
-        "claude_ai": false,
-        "kiro": true,
-        "codex": true,
-        "universal": true
-      },
-      "category": "development",
-      "tags": [
-        "api",
-        "skills"
-      ],
-      "score": 51
-    },
-    {
-      "skill_id": "antonbabenko/terraform-skill",
-      "spec": {
-        "name": "terraform-skill",
-        "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
-        "license": "NOASSERTION",
-        "compatibility": null,
-        "metadata": {},
-        "allowed_tools": null
-      },
-      "discovery": {
-        "source_id": "community-repos",
-        "source_type": "github_repo",
-        "source_url": "https://github.com/antonbabenko/terraform-skill",
-        "source_path": "",
-        "install_url": "https://github.com/antonbabenko/terraform-skill/tree/master",
-        "last_synced": "2026-09-12T08:26:29.172129Z",
-        "upstream_commit": "",
-        "repo": "antonbabenko/terraform-skill",
-        "alternate_sources": []
-      },
-      "signals": {
-        "repo_stars": 2338,
-        "last_commit_date": "2026-07-03",
-        "has_scripts": false,
-        "has_references": false,
-        "file_count": 0,
-        "open_issues": null,
-        "install_count": 0,
-        "source_count": 1
-      },
-      "platform": {
-        "claude_code": true,
-        "claude_ai": false,
-        "kiro": true,
-        "codex": true,
-        "universal": true
-      },
-      "category": "devops",
-      "tags": [
-        "skill",
-        "terraform"
-      ],
-      "score": 51
+      "score": 50
     },
     {
       "skill_id": "arpitg1304/robotics-agent-skills",
@@ -733,6 +688,51 @@
         "skills"
       ],
       "score": 50
+    },
+    {
+      "skill_id": "veniceai/skills",
+      "spec": {
+        "name": "skills",
+        "description": "Agent Skills for the Venice.ai API. One folder per surface area, each with a SKILL.md for agent runtimes (Cursor, Claude, Codex, etc.).",
+        "license": "MIT",
+        "compatibility": null,
+        "metadata": {},
+        "allowed_tools": null
+      },
+      "discovery": {
+        "source_id": "community-repos",
+        "source_type": "github_repo",
+        "source_url": "https://github.com/veniceai/skills",
+        "source_path": "",
+        "install_url": "https://github.com/veniceai/skills/tree/main",
+        "last_synced": "2026-09-12T08:26:29.172786Z",
+        "upstream_commit": "",
+        "repo": "veniceai/skills",
+        "alternate_sources": []
+      },
+      "signals": {
+        "repo_stars": 141,
+        "last_commit_date": "2026-09-07",
+        "has_scripts": false,
+        "has_references": false,
+        "file_count": 0,
+        "open_issues": null,
+        "install_count": 0,
+        "source_count": 1
+      },
+      "platform": {
+        "claude_code": true,
+        "claude_ai": false,
+        "kiro": true,
+        "codex": true,
+        "universal": true
+      },
+      "category": "development",
+      "tags": [
+        "api",
+        "skills"
+      ],
+      "score": 49
     },
     {
       "skill_id": "seb1n/awesome-ai-agent-skills",
@@ -1011,5 +1011,5 @@
     }
   ],
   "total": 22,
-  "generated_at": "2026-12-06T12:55:39.474707+00:00"
+  "generated_at": "2026-12-07T14:45:34.695954+00:00"
 }
