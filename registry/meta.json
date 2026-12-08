@@ -1,20 +1,20 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-07T14:45:34.846559Z",
+  "last_synced": "2026-12-08T15:13:26.289368Z",
   "version": "1",
   "categories": {
-    "document": 745,
-    "development": 5082,
-    "devops": 1027,
-    "data": 779,
-    "creative": 862,
+    "document": 746,
+    "development": 5106,
+    "devops": 1028,
+    "data": 776,
+    "creative": 858,
     "security": 143,
-    "productivity": 1038,
-    "education": 130,
-    "other": 1013,
-    "ecommerce": 84,
-    "content": 390
+    "productivity": 1040,
+    "education": 128,
+    "other": 1011,
+    "ecommerce": 81,
+    "content": 376
   },
   "sources": [
     "anthropics-skills",
@@ -59,14 +59,14 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1489,
-    "41-60": 9288,
+    "21-40": 1472,
+    "41-60": 9305,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 27,
-    "removed": 27,
+    "added": 47,
+    "removed": 47,
     "modified": 82,
     "total_old": 11293,
     "total_new": 11293
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:256992:1796654725262:dev-god",
+      "fingerprint": "skillhub:258247:1796742776618:dev-god",
       "skill_count": 5000,
-      "synced_at": "2026-12-07T14:45:34.846528+00:00",
+      "synced_at": "2026-12-08T15:13:26.289336+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -191,7 +191,7 @@
       "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
       "has_install_count": 44.59,
-      "has_stars": 71.7
+      "has_stars": 71.5
     },
     "source_health": {
       "skillhub-cn": {
@@ -319,7 +319,7 @@
       "removed_count": 0,
       "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 201,
+      "disambiguated_ids": 200,
       "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
       "largest_group": 0,
