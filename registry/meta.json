@@ -1,20 +1,20 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-09T17:40:51.762493Z",
+  "last_synced": "2026-12-10T19:17:10.936690Z",
   "version": "1",
   "categories": {
-    "document": 743,
-    "development": 5176,
-    "devops": 1022,
+    "document": 736,
+    "development": 5217,
+    "devops": 1025,
     "data": 769,
-    "creative": 840,
+    "creative": 828,
     "security": 142,
-    "productivity": 1040,
-    "education": 123,
-    "other": 1000,
-    "ecommerce": 78,
-    "content": 360
+    "productivity": 1035,
+    "education": 122,
+    "other": 989,
+    "ecommerce": 77,
+    "content": 353
   },
   "sources": [
     "anthropics-skills",
@@ -59,15 +59,15 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1377,
-    "41-60": 9400,
+    "21-40": 1360,
+    "41-60": 9417,
     "61-80": 413,
     "81-100": 103
   },
   "changelog": {
-    "added": 127,
-    "removed": 127,
-    "modified": 86,
+    "added": 65,
+    "removed": 65,
+    "modified": 75,
     "total_old": 11293,
     "total_new": 11293
   },
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:260188:1796837776273:dev-god",
+      "fingerprint": "skillhub:262725:1796930174868:dev-god",
       "skill_count": 5000,
-      "synced_at": "2026-12-09T17:40:51.762459+00:00",
+      "synced_at": "2026-12-10T19:17:10.936666+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -178,7 +178,7 @@
   "quality": {
     "total": 11293,
     "score": {
-      "avg": 44.3,
+      "avg": 44.4,
       "min": 21,
       "max": 87,
       "median": 44,
@@ -191,7 +191,7 @@
       "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
       "has_install_count": 44.59,
-      "has_stars": 70.76
+      "has_stars": 70.42
     },
     "source_health": {
       "skillhub-cn": {
@@ -319,7 +319,7 @@
       "removed_count": 0,
       "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 201,
+      "disambiguated_ids": 198,
       "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
       "largest_group": 0,
