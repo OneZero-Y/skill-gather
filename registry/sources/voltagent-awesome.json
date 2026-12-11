@@ -185,7 +185,7 @@
         "lambdatest/agent",
         "skills"
       ],
-      "score": 56
+      "score": 54
     },
     {
       "skill_id": "video-db/skills",
@@ -232,7 +232,7 @@
         "db/skills",
         "video"
       ],
-      "score": 55
+      "score": 53
     },
     {
       "skill_id": "angular/skills",
@@ -280,7 +280,7 @@
         "angular/angular",
         "developer"
       ],
-      "score": 51
+      "score": 49
     },
     {
       "skill_id": "NVIDIA/skills~6d5b7d",
@@ -29696,5 +29696,5 @@
     }
   ],
   "total": 646,
-  "generated_at": "2026-12-10T19:17:10.818766+00:00"
+  "generated_at": "2026-12-11T20:31:17.186149+00:00"
 }

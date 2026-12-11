@@ -91,6 +91,51 @@
       "score": 58
     },
     {
+      "skill_id": "Orchestra-Research/AI-Research-SKILLs",
+      "spec": {
+        "name": "ai-research-skills",
+        "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
+        "license": "MIT",
+        "compatibility": null,
+        "metadata": {},
+        "allowed_tools": null
+      },
+      "discovery": {
+        "source_id": "community-repos",
+        "source_type": "github_repo",
+        "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+        "source_path": "",
+        "install_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/main",
+        "last_synced": "2026-09-12T08:26:29.173791Z",
+        "upstream_commit": "",
+        "repo": "orchestra-research/ai-research-skills",
+        "alternate_sources": []
+      },
+      "signals": {
+        "repo_stars": 12580,
+        "last_commit_date": "2026-06-16",
+        "has_scripts": false,
+        "has_references": false,
+        "file_count": 0,
+        "open_issues": null,
+        "install_count": 0,
+        "source_count": 1
+      },
+      "platform": {
+        "claude_code": true,
+        "claude_ai": false,
+        "kiro": true,
+        "codex": true,
+        "universal": true
+      },
+      "category": "development",
+      "tags": [
+        "research",
+        "skills"
+      ],
+      "score": 57
+    },
+    {
       "skill_id": "qdrant/skills",
       "spec": {
         "name": "skills",
@@ -136,7 +181,7 @@
         "skills",
         "typescript"
       ],
-      "score": 58
+      "score": 56
     },
     {
       "skill_id": "snyk/agent-scan",
@@ -182,52 +227,7 @@
         "mcp",
         "scan"
       ],
-      "score": 58
-    },
-    {
-      "skill_id": "Orchestra-Research/AI-Research-SKILLs",
-      "spec": {
-        "name": "ai-research-skills",
-        "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
-        "license": "MIT",
-        "compatibility": null,
-        "metadata": {},
-        "allowed_tools": null
-      },
-      "discovery": {
-        "source_id": "community-repos",
-        "source_type": "github_repo",
-        "source_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-        "source_path": "",
-        "install_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/main",
-        "last_synced": "2026-09-12T08:26:29.173791Z",
-        "upstream_commit": "",
-        "repo": "orchestra-research/ai-research-skills",
-        "alternate_sources": []
-      },
-      "signals": {
-        "repo_stars": 12580,
-        "last_commit_date": "2026-06-16",
-        "has_scripts": false,
-        "has_references": false,
-        "file_count": 0,
-        "open_issues": null,
-        "install_count": 0,
-        "source_count": 1
-      },
-      "platform": {
-        "claude_code": true,
-        "claude_ai": false,
-        "kiro": true,
-        "codex": true,
-        "universal": true
-      },
-      "category": "development",
-      "tags": [
-        "research",
-        "skills"
-      ],
-      "score": 57
+      "score": 56
     },
     {
       "skill_id": "bergside/awesome-design-skills",
@@ -318,7 +318,7 @@
         "resend",
         "skills"
       ],
-      "score": 54
+      "score": 53
     },
     {
       "skill_id": "deanpeters/Product-Manager-Skills",
@@ -1011,5 +1011,5 @@
     }
   ],
   "total": 22,
-  "generated_at": "2026-12-10T19:17:10.817846+00:00"
+  "generated_at": "2026-12-11T20:31:17.184812+00:00"
 }
