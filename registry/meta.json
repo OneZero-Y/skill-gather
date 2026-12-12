@@ -1,20 +1,20 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-11T20:31:17.359080Z",
+  "last_synced": "2026-12-12T19:19:41.373051Z",
   "version": "1",
   "categories": {
-    "document": 736,
-    "development": 5233,
-    "devops": 1020,
-    "data": 768,
-    "creative": 827,
+    "document": 729,
+    "development": 5278,
+    "devops": 1014,
+    "data": 766,
+    "creative": 819,
     "security": 143,
     "productivity": 1031,
-    "education": 122,
-    "other": 986,
-    "ecommerce": 76,
-    "content": 351
+    "education": 119,
+    "other": 979,
+    "ecommerce": 75,
+    "content": 340
   },
   "sources": [
     "anthropics-skills",
@@ -43,8 +43,8 @@
     "aws-agent-toolkit": 104,
     "bytedance-deerflow": 29,
     "supabase-skills": 13,
-    "community-repos": 22,
     "voltagent-awesome": 646,
+    "community-repos": 22,
     "skillhub-cn": 5000,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
@@ -59,15 +59,15 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1344,
-    "41-60": 9433,
-    "61-80": 413,
+    "21-40": 1312,
+    "41-60": 9466,
+    "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 32,
-    "removed": 32,
-    "modified": 74,
+    "added": 61,
+    "removed": 61,
+    "modified": 79,
     "total_old": 11293,
     "total_new": 11293
   },
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:265691:1797020781806:dev-god",
+      "fingerprint": "skillhub:267552:1797103006586:dev-god",
       "skill_count": 5000,
-      "synced_at": "2026-12-11T20:31:17.359044+00:00",
+      "synced_at": "2026-12-12T19:19:41.373018+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -178,7 +178,7 @@
   "quality": {
     "total": 11293,
     "score": {
-      "avg": 44.4,
+      "avg": 44.5,
       "min": 21,
       "max": 87,
       "median": 44,
@@ -191,7 +191,7 @@
       "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
       "has_install_count": 44.59,
-      "has_stars": 70.29
+      "has_stars": 70.02
     },
     "source_health": {
       "skillhub-cn": {
@@ -319,7 +319,7 @@
       "removed_count": 0,
       "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 198,
+      "disambiguated_ids": 199,
       "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
       "largest_group": 0,
