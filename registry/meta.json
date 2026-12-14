@@ -1,20 +1,20 @@
 {
-  "total_skills": 11293,
+  "total_skills": 11289,
   "sources_count": 15,
-  "last_synced": "2026-12-13T18:52:32.263413Z",
+  "last_synced": "2026-12-14T20:28:52.814526Z",
   "version": "1",
   "categories": {
-    "document": 699,
-    "development": 5399,
+    "document": 691,
+    "development": 5431,
     "devops": 1011,
-    "data": 754,
-    "creative": 797,
-    "security": 140,
-    "productivity": 1027,
-    "education": 112,
-    "other": 954,
-    "ecommerce": 72,
-    "content": 328
+    "data": 751,
+    "creative": 793,
+    "security": 139,
+    "productivity": 1026,
+    "education": 107,
+    "other": 946,
+    "ecommerce": 71,
+    "content": 323
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 5000,
+    "skillhub-cn": 4996,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11288,
+    "claude_code": 11284,
     "claude_ai": 21,
-    "kiro": 11269,
-    "codex": 10512,
-    "universal": 11282
+    "kiro": 11265,
+    "codex": 10508,
+    "universal": 11278
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1252,
-    "41-60": 9526,
+    "21-40": 1226,
+    "41-60": 9548,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 183,
-    "removed": 183,
-    "modified": 44,
+    "added": 58,
+    "removed": 62,
+    "modified": 68,
     "total_old": 11293,
-    "total_new": 11293
+    "total_new": 11289
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:268422:1797187891827:dev-god",
-      "skill_count": 5000,
-      "synced_at": "2026-12-13T18:52:32.263383+00:00",
+      "fingerprint": "skillhub:270678:1797280108871:dev-god",
+      "skill_count": 4996,
+      "synced_at": "2026-12-14T20:28:52.814499+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,9 +176,9 @@
     }
   },
   "quality": {
-    "total": 11293,
+    "total": 11289,
     "score": {
-      "avg": 44.5,
+      "avg": 44.6,
       "min": 21,
       "max": 87,
       "median": 44,
@@ -186,16 +186,16 @@
       "spread": 66
     },
     "coverage_pct": {
-      "has_description": 99.73,
+      "has_description": 99.74,
       "has_license": 2.57,
-      "traceable_to_repo": 55.72,
+      "traceable_to_repo": 55.74,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.59,
-      "has_stars": 68.97
+      "has_install_count": 44.57,
+      "has_stars": 68.7
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 5000,
+        "skills": 4996,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11293,
-      "removed_count": 0,
-      "removed_by_location": 0,
+      "output_count": 11289,
+      "removed_count": 4,
+      "removed_by_location": 4,
       "removed_by_content": 0,
-      "disambiguated_ids": 195,
-      "dedup_rate_pct": 0.0,
+      "disambiguated_ids": 196,
+      "dedup_rate_pct": 0.04,
       "multi_source_skills": 0,
-      "largest_group": 0,
-      "largest_group_key": "",
+      "largest_group": 2,
+      "largest_group_key": "api.skillhub.cn/org-unhar74t/injection-mold-procurement-radar",
       "top_overlapping_source_pairs": {}
     }
   }
