@@ -464,9 +464,9 @@ MIT
 |---|---|
 | **Total Skills** | 11293 |
 | **Data Sources** | 15 |
-| **Last Synced** | 2026-12-16 15:08 UTC |
+| **Last Synced** | 2026-12-17 10:48 UTC |
 
-**By Category** (top 5): development `5456` · productivity `1020` · devops `1011` · other `937` · creative `794`
+**By Category** (top 5): development `5485` · productivity `1020` · devops `1007` · other `923` · creative `800`
 
 **Platform Compatibility**: Claude Code `11288` · Kiro `11269` · Codex `10512` · Claude.ai `21` · Universal `11282`
 
@@ -487,6 +487,6 @@ MIT
   - `vercel-agent-skills`
   - `voltagent-awesome`
 
-> Last sync: no changes detected
+> Last sync changes: +112 added / -112 removed / ~87 modified
 
 <!-- REGISTRY-STATS-END -->
