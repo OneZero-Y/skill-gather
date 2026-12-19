@@ -1,20 +1,20 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-18T10:21:51.157782Z",
+  "last_synced": "2026-12-19T09:53:56.759906Z",
   "version": "1",
   "categories": {
-    "document": 680,
-    "development": 5485,
-    "devops": 1007,
-    "data": 764,
-    "creative": 800,
+    "document": 687,
+    "development": 5483,
+    "devops": 1005,
+    "data": 770,
+    "creative": 796,
     "security": 137,
     "productivity": 1020,
-    "education": 101,
-    "other": 923,
-    "ecommerce": 69,
-    "content": 307
+    "education": 100,
+    "other": 922,
+    "ecommerce": 68,
+    "content": 305
   },
   "sources": [
     "anthropics-skills",
@@ -59,15 +59,15 @@
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1187,
-    "41-60": 9591,
+    "21-40": 1177,
+    "41-60": 9601,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 0,
-    "removed": 0,
-    "modified": 0,
+    "added": 32,
+    "removed": 32,
+    "modified": 246,
     "total_old": 11293,
     "total_new": 11293
   },
@@ -115,10 +115,10 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:276637:1797504479098:tencent-docs",
+      "fingerprint": "skillhub:279445:1797673994495:tencent-docs",
       "skill_count": 5000,
-      "synced_at": "2026-12-17T10:48:25.952826+00:00",
-      "skipped": true
+      "synced_at": "2026-12-19T09:53:56.759876+00:00",
+      "skipped": false
     },
     "microsoft-vscode-skills": {
       "fingerprint": "microsoft/vscode@main:a8f49160195d",
@@ -178,7 +178,7 @@
   "quality": {
     "total": 11293,
     "score": {
-      "avg": 44.6,
+      "avg": 44.7,
       "min": 24,
       "max": 87,
       "median": 44,
@@ -191,16 +191,15 @@
       "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
       "has_install_count": 44.59,
-      "has_stars": 67.4
+      "has_stars": 68.56
     },
     "source_health": {
       "skillhub-cn": {
         "skills": 5000,
-        "status": "degraded",
+        "status": "ok",
         "shards": [
           "skillhub-cn.json"
-        ],
-        "error": "SkillHub page 3 failed: SkillHub API returned HTTP 522 on page 3 (body: )"
+        ]
       },
       "mcpmarket-cn": {
         "skills": 4769,
@@ -320,7 +319,7 @@
       "removed_count": 0,
       "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 0,
+      "disambiguated_ids": 181,
       "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
       "largest_group": 0,
