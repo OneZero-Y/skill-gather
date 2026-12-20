@@ -1,20 +1,20 @@
 {
-  "total_skills": 11293,
+  "total_skills": 11291,
   "sources_count": 15,
-  "last_synced": "2026-12-19T09:53:56.759906Z",
+  "last_synced": "2026-12-20T09:57:59.460024Z",
   "version": "1",
   "categories": {
-    "document": 687,
-    "development": 5483,
-    "devops": 1005,
-    "data": 770,
-    "creative": 796,
+    "document": 684,
+    "development": 5477,
+    "devops": 1000,
+    "data": 767,
+    "creative": 800,
     "security": 137,
-    "productivity": 1020,
+    "productivity": 1019,
     "education": 100,
-    "other": 922,
-    "ecommerce": 68,
-    "content": 305
+    "other": 920,
+    "ecommerce": 66,
+    "content": 321
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 5000,
+    "skillhub-cn": 4998,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11288,
+    "claude_code": 11286,
     "claude_ai": 21,
-    "kiro": 11269,
-    "codex": 10512,
-    "universal": 11282
+    "kiro": 11267,
+    "codex": 10510,
+    "universal": 11280
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1177,
-    "41-60": 9601,
+    "21-40": 1167,
+    "41-60": 9609,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 32,
-    "removed": 32,
-    "modified": 246,
+    "added": 44,
+    "removed": 46,
+    "modified": 30,
     "total_old": 11293,
-    "total_new": 11293
+    "total_new": 11291
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:279445:1797673994495:tencent-docs",
-      "skill_count": 5000,
-      "synced_at": "2026-12-19T09:53:56.759876+00:00",
+      "fingerprint": "skillhub:280502:1797760651656:tencent-docs",
+      "skill_count": 4998,
+      "synced_at": "2026-12-20T09:57:59.459990+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,7 +176,7 @@
     }
   },
   "quality": {
-    "total": 11293,
+    "total": 11291,
     "score": {
       "avg": 44.7,
       "min": 24,
@@ -188,14 +188,14 @@
     "coverage_pct": {
       "has_description": 99.76,
       "has_license": 2.57,
-      "traceable_to_repo": 55.72,
+      "traceable_to_repo": 55.73,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.59,
-      "has_stars": 68.56
+      "has_install_count": 44.58,
+      "has_stars": 68.4
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 5000,
+        "skills": 4998,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11293,
-      "removed_count": 0,
-      "removed_by_location": 0,
+      "output_count": 11291,
+      "removed_count": 2,
+      "removed_by_location": 2,
       "removed_by_content": 0,
-      "disambiguated_ids": 181,
-      "dedup_rate_pct": 0.0,
+      "disambiguated_ids": 180,
+      "dedup_rate_pct": 0.02,
       "multi_source_skills": 0,
-      "largest_group": 0,
-      "largest_group_key": "",
+      "largest_group": 2,
+      "largest_group_key": "api.skillhub.cn/user_2f27c082/special-purpose-animals-plants-bid-forecast",
       "top_overlapping_source_pairs": {}
     }
   }
