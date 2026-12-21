@@ -1,18 +1,18 @@
 {
-  "total_skills": 11291,
+  "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-20T09:57:59.460024Z",
+  "last_synced": "2026-12-21T11:33:36.622783Z",
   "version": "1",
   "categories": {
     "document": 684,
-    "development": 5477,
-    "devops": 1000,
-    "data": 767,
-    "creative": 800,
+    "development": 5479,
+    "devops": 999,
+    "data": 769,
+    "creative": 801,
     "security": 137,
     "productivity": 1019,
-    "education": 100,
-    "other": 920,
+    "education": 99,
+    "other": 919,
     "ecommerce": 66,
     "content": 321
   },
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 4998,
+    "skillhub-cn": 5000,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11286,
+    "claude_code": 11288,
     "claude_ai": 21,
-    "kiro": 11267,
-    "codex": 10510,
-    "universal": 11280
+    "kiro": 11269,
+    "codex": 10512,
+    "universal": 11282
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1167,
-    "41-60": 9609,
+    "21-40": 1163,
+    "41-60": 9615,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 44,
-    "removed": 46,
-    "modified": 30,
-    "total_old": 11293,
-    "total_new": 11291
+    "added": 15,
+    "removed": 13,
+    "modified": 80,
+    "total_old": 11291,
+    "total_new": 11293
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:280502:1797760651656:tencent-docs",
-      "skill_count": 4998,
-      "synced_at": "2026-12-20T09:57:59.459990+00:00",
+      "fingerprint": "skillhub:282360:1797852791829:tencent-docs",
+      "skill_count": 5000,
+      "synced_at": "2026-12-21T11:33:36.622760+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,7 +176,7 @@
     }
   },
   "quality": {
-    "total": 11291,
+    "total": 11293,
     "score": {
       "avg": 44.7,
       "min": 24,
@@ -188,14 +188,14 @@
     "coverage_pct": {
       "has_description": 99.76,
       "has_license": 2.57,
-      "traceable_to_repo": 55.73,
+      "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.58,
-      "has_stars": 68.4
+      "has_install_count": 44.59,
+      "has_stars": 68.46
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 4998,
+        "skills": 5000,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11291,
-      "removed_count": 2,
-      "removed_by_location": 2,
+      "output_count": 11293,
+      "removed_count": 0,
+      "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 180,
-      "dedup_rate_pct": 0.02,
+      "disambiguated_ids": 183,
+      "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
-      "largest_group": 2,
-      "largest_group_key": "api.skillhub.cn/user_2f27c082/special-purpose-animals-plants-bid-forecast",
+      "largest_group": 0,
+      "largest_group_key": "",
       "top_overlapping_source_pairs": {}
     }
   }
