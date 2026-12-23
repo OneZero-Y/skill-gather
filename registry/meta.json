@@ -1,7 +1,7 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-22T11:03:08.334260Z",
+  "last_synced": "2026-12-23T11:13:52.406884Z",
   "version": "1",
   "categories": {
     "document": 685,
@@ -65,9 +65,9 @@
     "81-100": 103
   },
   "changelog": {
-    "added": 12,
-    "removed": 12,
-    "modified": 73,
+    "added": 0,
+    "removed": 0,
+    "modified": 0,
     "total_old": 11293,
     "total_new": 11293
   },
@@ -118,7 +118,7 @@
       "fingerprint": "skillhub:284764:1797937361833:tencent-docs",
       "skill_count": 5000,
       "synced_at": "2026-12-22T11:03:08.334233+00:00",
-      "skipped": false
+      "skipped": true
     },
     "microsoft-vscode-skills": {
       "fingerprint": "microsoft/vscode@main:a8f49160195d",
@@ -196,10 +196,11 @@
     "source_health": {
       "skillhub-cn": {
         "skills": 5000,
-        "status": "ok",
+        "status": "degraded",
         "shards": [
           "skillhub-cn.json"
-        ]
+        ],
+        "error": "SkillHub page 4 failed: SkillHub API returned HTTP 522 on page 4 (body: )"
       },
       "mcpmarket-cn": {
         "skills": 4769,
@@ -319,7 +320,7 @@
       "removed_count": 0,
       "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 178,
+      "disambiguated_ids": 0,
       "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
       "largest_group": 0,

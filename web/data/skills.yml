@@ -1,15 +1,15 @@
-generated_at: '2026-12-22T11:03:09.095071+00:00'
+generated_at: '2026-12-23T11:13:53.546457+00:00'
 total: 11293
 site:
   title: Skill Gather
   description: AI Agent Skill 发现引擎 · 兼容性注册表
 meta:
-  last_synced: '2026-12-22T11:03:08.334260Z'
+  last_synced: '2026-12-23T11:13:52.406884Z'
   sources_count: 15
   changelog:
-    added: 12
-    removed: 12
-    modified: 73
+    added: 0
+    removed: 0
+    modified: 0
     total_old: 11293
     total_new: 11293
 categories:

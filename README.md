@@ -464,7 +464,7 @@ MIT
 |---|---|
 | **Total Skills** | 11293 |
 | **Data Sources** | 15 |
-| **Last Synced** | 2026-12-22 11:03 UTC |
+| **Last Synced** | 2026-12-23 11:13 UTC |
 
 **By Category** (top 5): development `5481` · productivity `1019` · devops `999` · other `921` · creative `797`
 
@@ -487,6 +487,6 @@ MIT
   - `vercel-agent-skills`
   - `voltagent-awesome`
 
-> Last sync changes: +12 added / -12 removed / ~73 modified
+> Last sync: no changes detected
 
 <!-- REGISTRY-STATS-END -->
