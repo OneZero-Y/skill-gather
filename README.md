@@ -464,7 +464,7 @@ MIT
 |---|---|
 | **Total Skills** | 11293 |
 | **Data Sources** | 15 |
-| **Last Synced** | 2026-12-24 11:12 UTC |
+| **Last Synced** | 2026-12-25 11:22 UTC |
 
 **By Category** (top 5): development `5481` · productivity `1019` · devops `999` · other `921` · creative `797`
 

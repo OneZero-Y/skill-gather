@@ -1,7 +1,7 @@
 {
   "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2026-12-24T11:12:20.691116Z",
+  "last_synced": "2026-12-25T11:22:31.741219Z",
   "version": "1",
   "categories": {
     "document": 685,
@@ -200,7 +200,7 @@
         "shards": [
           "skillhub-cn.json"
         ],
-        "error": "SkillHub API returned HTTP 522 on page 1 (body: )"
+        "error": "SkillHub page 9 failed: SkillHub API returned HTTP 522 on page 9 (body: )"
       },
       "mcpmarket-cn": {
         "skills": 4769,
