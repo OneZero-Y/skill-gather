@@ -1,10 +1,10 @@
-generated_at: '2026-12-30T11:37:23.430774+00:00'
+generated_at: '2026-12-31T11:58:04.076424+00:00'
 total: 11293
 site:
   title: Skill Gather
   description: AI Agent Skill 发现引擎 · 兼容性注册表
 meta:
-  last_synced: '2026-12-30T11:37:22.375659Z'
+  last_synced: '2026-12-31T11:58:03.281633Z'
   sources_count: 15
   changelog:
     added: 0
@@ -22644,28 +22644,6 @@ skills:
   - universal
   license: MIT
   zh_keywords: 人工智能 AI 机器学习 开发 Claude Code Kiro Codex 通用
-- id: antonbabenko/terraform-skill
-  name: terraform-skill
-  description: Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD,
-    and production patterns
-  description_full: Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD,
-    and production patterns
-  category: devops
-  score: 51
-  tags:
-  - skill
-  - terraform
-  source: community-repos
-  install_url: https://github.com/antonbabenko/terraform-skill/tree/master
-  stars: 2338
-  installs: 0
-  platforms:
-  - claude_code
-  - kiro
-  - codex
-  - universal
-  license: NOASSERTION
-  zh_keywords: Terraform 基础设施 IaC DevOps Claude Code Kiro Codex 通用
 - id: skillhub-cn/anti-fraud~ba81e0
   name: anti-fraud
   description: 反电信网络诈骗（反诈）专家技能。当用户描述一个疑似诈骗的场景、短信、电话、链接、聊天记录、App、投资平台、招聘信息或转账要求，并询问「这是不是诈骗」「要不要转钱」「怎么止损」「钱还能不能追回来」，或需要识别诈骗话术、拆解骗局结构、生成报案材料与取证清单时使用。同时在对话中主动嗅探「转账、验证码、屏幕共享、安全账户、保
@@ -23854,6 +23832,28 @@ skills:
   - universal
   license: ''
   zh_keywords: 内容 Claude Code Kiro Codex 通用
+- id: antonbabenko/terraform-skill
+  name: terraform-skill
+  description: Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD,
+    and production patterns
+  description_full: Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD,
+    and production patterns
+  category: devops
+  score: 50
+  tags:
+  - skill
+  - terraform
+  source: community-repos
+  install_url: https://github.com/antonbabenko/terraform-skill/tree/master
+  stars: 2338
+  installs: 0
+  platforms:
+  - claude_code
+  - kiro
+  - codex
+  - universal
+  license: NOASSERTION
+  zh_keywords: Terraform 基础设施 IaC DevOps Claude Code Kiro Codex 通用
 - id: rudrankriyam/app-store-connect-cli-skills
   name: app-store-connect-cli-skills
   description: Skills to automate app store deployed and everything related to it

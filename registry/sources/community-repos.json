@@ -547,7 +547,7 @@
         "skill",
         "terraform"
       ],
-      "score": 51
+      "score": 50
     },
     {
       "skill_id": "rudrankriyam/app-store-connect-cli-skills",
@@ -1011,5 +1011,5 @@
     }
   ],
   "total": 22,
-  "generated_at": "2026-12-30T11:37:22.240305+00:00"
+  "generated_at": "2026-12-31T11:58:03.143680+00:00"
 }
