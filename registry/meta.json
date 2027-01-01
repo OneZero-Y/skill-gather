@@ -1,20 +1,20 @@
 {
-  "total_skills": 11293,
+  "total_skills": 11292,
   "sources_count": 15,
-  "last_synced": "2026-12-31T11:58:03.281633Z",
+  "last_synced": "2027-01-01T12:14:30.787246Z",
   "version": "1",
   "categories": {
-    "document": 702,
-    "development": 5468,
-    "devops": 987,
-    "data": 799,
-    "creative": 797,
+    "document": 703,
+    "development": 5447,
+    "devops": 980,
+    "data": 801,
+    "creative": 800,
     "security": 140,
-    "productivity": 1020,
-    "education": 94,
-    "other": 914,
-    "ecommerce": 67,
-    "content": 305
+    "productivity": 1025,
+    "education": 95,
+    "other": 922,
+    "ecommerce": 66,
+    "content": 313
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 5000,
+    "skillhub-cn": 4999,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11288,
+    "claude_code": 11287,
     "claude_ai": 21,
-    "kiro": 11269,
-    "codex": 10512,
-    "universal": 11282
+    "kiro": 11268,
+    "codex": 10511,
+    "universal": 11281
   },
   "score_distribution": {
     "0-20": 0,
-    "21-40": 1099,
-    "41-60": 9679,
+    "21-40": 1085,
+    "41-60": 9692,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 0,
-    "removed": 0,
-    "modified": 0,
+    "added": 99,
+    "removed": 100,
+    "modified": 274,
     "total_old": 11293,
-    "total_new": 11293
+    "total_new": 11292
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,10 +115,10 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:294559:1798369132916:tencent-docs",
-      "skill_count": 5000,
-      "synced_at": "2026-12-27T10:59:24.995373+00:00",
-      "skipped": true
+      "fingerprint": "skillhub:303553:1798805628423:cic",
+      "skill_count": 4999,
+      "synced_at": "2027-01-01T12:14:30.787224+00:00",
+      "skipped": false
     },
     "microsoft-vscode-skills": {
       "fingerprint": "microsoft/vscode@main:a8f49160195d",
@@ -176,9 +176,9 @@
     }
   },
   "quality": {
-    "total": 11293,
+    "total": 11292,
     "score": {
-      "avg": 44.7,
+      "avg": 44.8,
       "min": 24,
       "max": 87,
       "median": 44,
@@ -186,21 +186,20 @@
       "spread": 63
     },
     "coverage_pct": {
-      "has_description": 99.76,
+      "has_description": 99.77,
       "has_license": 2.57,
-      "traceable_to_repo": 55.72,
+      "traceable_to_repo": 55.73,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.59,
-      "has_stars": 68.52
+      "has_install_count": 44.58,
+      "has_stars": 69.04
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 5000,
-        "status": "degraded",
+        "skills": 4999,
+        "status": "ok",
         "shards": [
           "skillhub-cn.json"
-        ],
-        "error": "SkillHub API returned HTTP 522 on page 1 (body: )"
+        ]
       },
       "mcpmarket-cn": {
         "skills": 4769,
@@ -316,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11293,
-      "removed_count": 0,
-      "removed_by_location": 0,
+      "output_count": 11292,
+      "removed_count": 1,
+      "removed_by_location": 1,
       "removed_by_content": 0,
-      "disambiguated_ids": 0,
-      "dedup_rate_pct": 0.0,
+      "disambiguated_ids": 186,
+      "dedup_rate_pct": 0.01,
       "multi_source_skills": 0,
-      "largest_group": 0,
-      "largest_group_key": "",
+      "largest_group": 2,
+      "largest_group_key": "api.skillhub.cn/org-unhar74t/reactor-vessel-procurement-radar",
       "top_overlapping_source_pairs": {}
     }
   }
