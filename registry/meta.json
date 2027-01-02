@@ -1,20 +1,20 @@
 {
-  "total_skills": 11292,
+  "total_skills": 11293,
   "sources_count": 15,
-  "last_synced": "2027-01-01T12:14:30.787246Z",
+  "last_synced": "2027-01-02T11:07:38.167738Z",
   "version": "1",
   "categories": {
-    "document": 703,
-    "development": 5447,
-    "devops": 980,
-    "data": 801,
-    "creative": 800,
+    "document": 704,
+    "development": 5424,
+    "devops": 986,
+    "data": 814,
+    "creative": 801,
     "security": 140,
     "productivity": 1025,
     "education": 95,
     "other": 922,
-    "ecommerce": 66,
-    "content": 313
+    "ecommerce": 67,
+    "content": 315
   },
   "sources": [
     "anthropics-skills",
@@ -45,31 +45,31 @@
     "supabase-skills": 13,
     "voltagent-awesome": 646,
     "community-repos": 22,
-    "skillhub-cn": 4999,
+    "skillhub-cn": 5000,
     "microsoft-vscode-skills": 13,
     "mcpmarket-cn": 4769,
     "heilcheng-awesome": 6
   },
   "platform_counts": {
-    "claude_code": 11287,
+    "claude_code": 11288,
     "claude_ai": 21,
-    "kiro": 11268,
-    "codex": 10511,
-    "universal": 11281
+    "kiro": 11269,
+    "codex": 10512,
+    "universal": 11282
   },
   "score_distribution": {
     "0-20": 0,
     "21-40": 1085,
-    "41-60": 9692,
+    "41-60": 9693,
     "61-80": 412,
     "81-100": 103
   },
   "changelog": {
-    "added": 99,
-    "removed": 100,
-    "modified": 274,
-    "total_old": 11293,
-    "total_new": 11292
+    "added": 11,
+    "removed": 10,
+    "modified": 70,
+    "total_old": 11292,
+    "total_new": 11293
   },
   "source_sync_state": {
     "mcpmarket-cn": {
@@ -115,9 +115,9 @@
       "skipped": true
     },
     "skillhub-cn": {
-      "fingerprint": "skillhub:303553:1798805628423:cic",
-      "skill_count": 4999,
-      "synced_at": "2027-01-01T12:14:30.787224+00:00",
+      "fingerprint": "skillhub:304949:1798888010200:cic",
+      "skill_count": 5000,
+      "synced_at": "2027-01-02T11:07:38.167705+00:00",
       "skipped": false
     },
     "microsoft-vscode-skills": {
@@ -176,7 +176,7 @@
     }
   },
   "quality": {
-    "total": 11292,
+    "total": 11293,
     "score": {
       "avg": 44.8,
       "min": 24,
@@ -186,16 +186,16 @@
       "spread": 63
     },
     "coverage_pct": {
-      "has_description": 99.77,
+      "has_description": 99.76,
       "has_license": 2.57,
-      "traceable_to_repo": 55.73,
+      "traceable_to_repo": 55.72,
       "confirmed_by_multiple_sources": 0.39,
-      "has_install_count": 44.58,
-      "has_stars": 69.04
+      "has_install_count": 44.59,
+      "has_stars": 69.06
     },
     "source_health": {
       "skillhub-cn": {
-        "skills": 4999,
+        "skills": 5000,
         "status": "ok",
         "shards": [
           "skillhub-cn.json"
@@ -315,15 +315,15 @@
     },
     "dedup": {
       "input_count": 11293,
-      "output_count": 11292,
-      "removed_count": 1,
-      "removed_by_location": 1,
+      "output_count": 11293,
+      "removed_count": 0,
+      "removed_by_location": 0,
       "removed_by_content": 0,
-      "disambiguated_ids": 186,
-      "dedup_rate_pct": 0.01,
+      "disambiguated_ids": 187,
+      "dedup_rate_pct": 0.0,
       "multi_source_skills": 0,
-      "largest_group": 2,
-      "largest_group_key": "api.skillhub.cn/org-unhar74t/reactor-vessel-procurement-radar",
+      "largest_group": 0,
+      "largest_group_key": "",
       "top_overlapping_source_pairs": {}
     }
   }
